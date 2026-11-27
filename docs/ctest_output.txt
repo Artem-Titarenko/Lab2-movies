@@ -1,0 +1,41 @@
+Test project /workspace/scratch/7b6d75bb8704/build_clean_movies
+      Start  1: movie_1
+ 1/18 Test  #1: movie_1 ..........................   Passed    0.01 sec
+      Start  2: movie_2
+ 2/18 Test  #2: movie_2 ..........................   Passed    0.01 sec
+      Start  3: movie_3
+ 3/18 Test  #3: movie_3 ..........................   Passed    0.01 sec
+      Start  4: movie_4
+ 4/18 Test  #4: movie_4 ..........................   Passed    0.01 sec
+      Start  5: movie_5
+ 5/18 Test  #5: movie_5 ..........................   Passed    0.01 sec
+      Start  6: movie_6
+ 6/18 Test  #6: movie_6 ..........................   Passed    0.01 sec
+      Start  7: movie_7
+ 7/18 Test  #7: movie_7 ..........................   Passed    0.01 sec
+      Start  8: movie_8
+ 8/18 Test  #8: movie_8 ..........................   Passed    0.01 sec
+      Start  9: movie_9
+ 9/18 Test  #9: movie_9 ..........................   Passed    0.01 sec
+      Start 10: movie_10
+10/18 Test #10: movie_10 .........................   Passed    0.01 sec
+      Start 11: movie_11
+11/18 Test #11: movie_11 .........................   Passed    0.00 sec
+      Start 12: movie_12
+12/18 Test #12: movie_12 .........................   Passed    0.01 sec
+      Start 13: movie_13
+13/18 Test #13: movie_13 .........................   Passed    0.01 sec
+      Start 14: movie_14
+14/18 Test #14: movie_14 .........................   Passed    0.01 sec
+      Start 15: movie_15
+15/18 Test #15: movie_15 .........................   Passed    0.01 sec
+      Start 16: movie_16
+16/18 Test #16: movie_16 .........................   Passed    0.01 sec
+      Start 17: movie_17
+17/18 Test #17: movie_17 .........................   Passed    0.01 sec
+      Start 18: movie_18
+18/18 Test #18: movie_18 .........................   Passed    0.01 sec
+
+100% tests passed out of 18
+
+Total Test time (real) =   0.12 sec

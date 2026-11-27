@@ -1,0 +1,9 @@
+[ 16%] Building CXX object CMakeFiles/movie.dir/src/movie.cpp.o
+[ 33%] Linking CXX static library libmovie.a
+[ 33%] Built target movie
+[ 66%] Building CXX object CMakeFiles/movie_demo.dir/src/main.cpp.o
+[ 66%] Building CXX object CMakeFiles/movie_tests.dir/tests/movie_test.cpp.o
+[ 83%] Linking CXX executable movie_demo
+[ 83%] Built target movie_demo
+[100%] Linking CXX executable movie_tests
+[100%] Built target movie_tests
